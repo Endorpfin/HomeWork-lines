@@ -17,6 +17,7 @@ public class Main {
 
         System.out.println("Задача 3");
         //#3
+
         fullName = "Иванов Семён Семёнович";
         String fullName1 = fullName.replace("ё","е");
         System.out.println("Данные Ф. И. О. сотрудника — " + fullName1);
